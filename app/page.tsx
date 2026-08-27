@@ -19,30 +19,46 @@ type Project = {
   title: string;
   summary: string;
   detail: string;
+  story?: string;
+  pipeline?: string[];
+  learning?: string;
   role: string;
   stack: string[];
   highlights: string[];
   href: string;
   ko: {
     label: string;
+    title: string;
     summary: string;
     detail: string;
+    story?: string;
+    pipeline?: string[];
+    learning?: string;
     role: string;
     highlights: string[];
   };
+};
+
+type TimelineNoteSection = {
+  label: string;
+  body: string;
 };
 
 type TimelineItem = {
   id: string;
   index: string;
   navLabel: string;
+  detailNavLabel: string;
   label: string;
   title: string;
   meta: string;
+  noteSections?: TimelineNoteSection[];
   ko: {
+    detailNavLabel: string;
     label: string;
     title: string;
     meta: string;
+    noteSections?: TimelineNoteSection[];
   };
 };
 
@@ -53,36 +69,84 @@ const projects: Project[] = [
     label: "STATISTICAL MODEL / 2026",
     title: "SPOTLINE",
     summary: "Forecasting tomorrow's restaurant visitors with a leakage-aware ridge regression model.",
-    detail: "A small but practical forecasting study for estimating the next day's restaurant visitors from weather, calendar, and recent demand signals.",
-    role: "Model design · feature engineering · evaluation",
+    detail: "SPOTLINE is the machine-learning layer of a computer-vision analytics pipeline designed for small businesses. Visitor signals captured from CCTV are stored as data, analyzed statistically, and returned to the front end as information that store owners can use.",
+    story: "Submitted to the Google AI Agent Challenge, SPOTLINE connects real-time visitor observation with practical decision support. Computer vision captures information about people entering a store, the signals are accumulated in a database, and a machine-learning model turns that history into statistical insight for the front end.",
+    pipeline: ["CCTV / Computer Vision", "Visitor data in DB", "ML model", "Statistical analysis", "Front-end insight"],
+    learning: "I owned the machine-learning part of the pipeline. Building this model gave me a practical way to study statistical analysis: how to define useful signals, prevent future-data leakage, validate a model, and translate predictions into information that people can act on.",
+    role: "Machine-learning model · statistical analysis · feature engineering",
     stack: ["Python", "Pandas", "scikit-learn", "Jupyter"],
     highlights: ["Ridge Regression + GridSearchCV", "5-Fold Cross Validation", "Future-data leakage prevention", "MAE 5.96 · R² 0.6552"],
     href: "https://github.com/prestige-kim/SPOTLINE_statistical_analysis_model",
     ko: {
-      label: "통계 모델 / 2026",
-      summary: "데이터 누수를 차단한 릿지 회귀 모델로 내일의 식당 방문객 수를 예측합니다.",
-      detail: "날씨, 달력, 최근 방문 수요를 바탕으로 식당의 다음 날 방문객 수를 추정하는 실용적인 예측 연구입니다.",
-      role: "모델 설계 · 피처 엔지니어링 · 평가",
-      highlights: ["릿지 회귀 + GridSearchCV", "5-Fold 교차 검증", "미래 데이터 누수 방지", "MAE 5.96 · R² 0.6552"],
+      label: "STATISTICAL MODEL / 2026",
+      title: "SPOTLINE",
+      summary: "데이터 누수 없이 내일의 식당 방문객 수를 예측하는 Ridge Regression 모델입니다.",
+      detail: "SPOTLINE은 소상공인을 위한 Computer Vision analytics pipeline의 machine-learning layer입니다. CCTV에서 포착한 방문객 신호를 데이터로 쌓고, 통계적으로 분석해 매장 운영에 활용할 수 있는 insight로 바꿉니다.",
+      story: "Google AI Agent Challenge에 출품한 SPOTLINE은 실시간 방문객 관찰과 실용적인 decision support를 연결합니다. Computer Vision으로 매장에 들어오는 사람의 흐름을 포착하고, DB에 쌓인 기록을 ML model로 분석해 front end에서 바로 읽을 수 있는 정보로 전달합니다.",
+      pipeline: ["CCTV / Computer Vision", "Visitor data 수집", "ML model", "Statistical analysis", "Front-end insight"],
+      learning: "이 프로젝트에서는 machine-learning model을 맡았습니다. 어떤 신호가 실제로 쓸모 있는지 정의하고, future-data leakage를 막고, 모델을 검증한 뒤 예측값을 사람이 활용할 수 있는 정보로 바꾸는 과정을 경험했습니다.",
+      role: "Machine-learning model · 통계 분석 · feature engineering",
+      highlights: ["Ridge Regression + GridSearchCV", "5-Fold Cross Validation", "Future-data leakage 방지", "MAE 5.96 · R² 0.6552"],
     },
   },
   {
-    slug: "ml-modeling",
+    slug: "portfolio-site",
     index: "02",
-    label: "LEARNING SYSTEM / 2026",
-    title: "ML MODELING",
-    summary: "A structured modeling bootcamp built around independent problem solving.",
-    detail: "A living learning system for practicing the full modeling loop: understand the data, define the prediction problem, build a baseline, evaluate, improve, and interpret.",
-    role: "Curriculum architecture · modeling practice · progress tracking",
-    stack: ["Python", "Jupyter", "scikit-learn", "Git"],
-    highlights: ["Problem-first modeling workflow", "Automated coaching rules", "Exercise and progress tracking", "Notes that preserve reusable concepts"],
-    href: "https://github.com/prestige-kim/ML_Modeling",
+    label: "PORTFOLIO / 2026",
+    title: "PORTFOLIO SITE",
+    summary: "A bilingual portfolio that turns projects, research, and experience into an interactive personal narrative.",
+    detail: "This portfolio brings selected work, research notes, recognition, and experience into one responsive interface. It is built with Next.js and vinext, then published automatically through GitHub Pages.",
+    role: "Product design · front-end implementation · deployment",
+    stack: ["Next.js", "TypeScript", "CSS", "vinext"],
+    highlights: ["Korean and English interface", "Responsive interactive project briefs", "Static export for GitHub Pages", "Automated deployment workflow"],
+    href: "https://github.com/prestige-kim/prestige-kim.github.io",
     ko: {
-      label: "학습 시스템 / 2026",
-      summary: "독립적인 문제 해결을 중심으로 설계한 구조화된 머신러닝 학습 시스템입니다.",
-      detail: "데이터 이해, 예측 문제 정의, 기준 모델 구축, 평가, 개선, 해석까지 모델링의 전체 흐름을 연습하는 살아 있는 학습 저장소입니다.",
-      role: "커리큘럼 구조 설계 · 모델링 실습 · 진도 기록",
-      highlights: ["문제 정의 중심의 모델링 흐름", "자동화된 코칭 규칙", "Exercise와 진도 추적", "재사용 가능한 개념을 남기는 노트"],
+      label: "PORTFOLIO / 2026",
+      title: "PORTFOLIO SITE",
+      summary: "프로젝트·연구·경험을 하나의 이야기로 연결한 한·영 인터랙티브 포트폴리오입니다.",
+      detail: "선별한 프로젝트와 연구 기록, 수상 및 경험을 하나의 반응형 인터페이스에 담았습니다. Next.js와 vinext로 구현하고 GitHub Pages를 통해 자동 배포합니다.",
+      role: "Product design · front-end 구현 · 배포",
+      highlights: ["한국어·영어 인터페이스", "반응형 project brief", "GitHub Pages용 static export", "자동 배포 workflow"],
+    },
+  },
+  {
+    slug: "cody-usage-overlay",
+    index: "03",
+    label: "MACOS UTILITY / 2026",
+    title: "CODY USAGE OVERLAY",
+    summary: "A native macOS overlay that follows Cody and keeps Codex usage and context limits visible.",
+    detail: "Cody Usage Overlay is a local macOS utility for Codex Desktop. It follows the Cody pet, shows the remaining weekly and five-hour usage limits, estimates the active context window, and becomes freely draggable when the pet is hidden.",
+    role: "Native app architecture · Codex integration · release automation",
+    stack: ["Swift 6", "AppKit", "Codex app-server", "GitHub Actions"],
+    highlights: ["Week · 5h · Context indicators", "Cody-aware window positioning", "Local-only data processing", "Apple Silicon release pipeline"],
+    href: "https://github.com/prestige-kim/cody-usage-overlay",
+    ko: {
+      label: "MACOS UTILITY / 2026",
+      title: "CODY USAGE OVERLAY",
+      summary: "Cody를 따라다니며 Codex 사용량과 context 잔여량을 보여주는 macOS 네이티브 오버레이입니다.",
+      detail: "Codex Desktop을 위한 로컬 macOS 유틸리티입니다. Cody 펫을 따라다니며 주간·5시간 사용 한도와 활성 context 잔여량을 보여주고, 펫을 숨기면 원하는 위치로 자유롭게 옮길 수 있습니다.",
+      role: "Native app architecture · Codex 연동 · release 자동화",
+      highlights: ["Week · 5h · Context 표시", "Cody 위치 기반 window 배치", "Local-only 데이터 처리", "Apple Silicon release pipeline"],
+    },
+  },
+  {
+    slug: "checkbd",
+    index: "04",
+    label: "LOCAL-FIRST HEALTH APP / 2026",
+    title: "CHECKBD",
+    summary: "A Korean local-first app for planning, recording, and analyzing nutrition and exercise for healthy bulking.",
+    detail: "checkBD helps users set a bulking goal, follow weight trends, and turn Korean natural-language meal entries into structured nutrition records. It prioritizes protein progress while keeping uncertain quantities reviewable and reusable.",
+    role: "Full-stack product development · data modeling · natural-language parsing",
+    stack: ["Python", "FastAPI", "React", "SQLite"],
+    highlights: ["Korean natural-language meal parsing", "Daily nutrition goals and progress", "Reusable personal unit conversions", "MFDS food-data synchronization"],
+    href: "https://github.com/prestige-kim/checkBD",
+    ko: {
+      label: "LOCAL-FIRST HEALTH APP / 2026",
+      title: "CHECKBD",
+      summary: "건강한 벌크업을 위해 식단과 운동을 계획·기록·분석하는 한국어 local-first 앱입니다.",
+      detail: "벌크업 목표와 체중 추세를 관리하고, 한국어 자연어 식단 입력을 구조화된 영양 기록으로 바꿉니다. 단백질 진행률을 우선 보여주면서 불확실한 수량은 확인하고 개인 환산값으로 다시 사용할 수 있게 설계했습니다.",
+      role: "Full-stack product 개발 · data modeling · 자연어 parsing",
+      highlights: ["한국어 자연어 식단 parsing", "하루 영양 목표와 진행률", "개인 단위 환산값 재사용", "식약처 식품 데이터 동기화"],
     },
   },
 ];
@@ -97,11 +161,11 @@ const researchEntries = [
     highlights: ["Economy Mode for limited reading time", "Batch-based paper processing", "papers / knowledge / reports / prompts", "Learning roadmap built from connected notes"],
     href: "https://github.com/prestige-kim/Analysis_of_ML_Papers",
     ko: {
-      label: "지식 관리 시스템 / 진행 중",
+      label: "KNOWLEDGE SYSTEM / ONGOING",
       title: "ML 논문 큐레이터 & 학습 보조 시스템",
-      summary: "머신러닝 논문을 재사용 가능한 지식으로 바꾸는 연구 기록입니다.",
-      detail: "논문 발견, 후보 필터링, 우선순위화, 승인, 분석, 지식 업데이트를 하나의 학습 흐름으로 연결합니다.",
-      highlights: ["제한된 읽기 시간을 위한 Economy Mode", "배치 단위 논문 처리", "papers / knowledge / reports / prompts", "연결된 노트로 만드는 학습 로드맵"],
+      summary: "머신러닝 논문을 다시 꺼내 쓸 수 있는 지식으로 정리하는 research log입니다.",
+      detail: "paper discovery부터 후보 filtering, prioritization, approval, analysis, knowledge update까지 하나의 learning workflow로 연결합니다.",
+      highlights: ["읽을 시간이 부족할 때 쓰는 Economy Mode", "Batch 단위 paper processing", "papers / knowledge / reports / prompts", "연결된 notes로 만드는 learning roadmap"],
     },
   },
 ];
@@ -110,38 +174,75 @@ const timelineItems: TimelineItem[] = [
   {
     id: "current",
     index: "01",
-    navLabel: "인턴",
+    navLabel: "Data Search",
+    detailNavLabel: "Career",
     label: "CURRENT / 2026",
     title: "Data Search Intern",
-    meta: "Impactive-AI · 2026.06 — 08",
-    ko: { label: "현재 / 2026", title: "데이터 검색 인턴", meta: "Impactive-AI · 2026.06 — 08" },
+    meta: "Impactive-AI · Jun 29 — Aug 28",
+    noteSections: [
+      {
+        label: "SCOPE",
+        body: "At Impactive-AI, I researched machine-readable time-series data across macroeconomics, commodities, agriculture, energy, and automotive markets.",
+      },
+      {
+        label: "VERIFICATION",
+        body: "I traced each request back to the issuing institution, then checked frequency, unit, historical coverage, and metadata. I also verified whether the source could be collected through an API, CSV, SDMX, or bulk download.",
+      },
+      {
+        label: "OUTPUT",
+        body: "The goal was to identify reproducible, analysis-ready pipelines—not just pages that mention data—while documenting access limits, costs, and fallback sources.",
+      },
+    ],
+    ko: {
+      detailNavLabel: "경력",
+      label: "CURRENT / 2026",
+      title: "Data Search 인턴",
+      meta: "Impactive-AI · 6월 29일 — 8월 28일",
+      noteSections: [
+        {
+          label: "조사 범위",
+          body: "Impactive-AI에서 거시경제·원자재·농업·에너지·자동차 시장의 시계열 데이터를 조사했습니다.",
+        },
+        {
+          label: "검증 방식",
+          body: "각 데이터 요청을 발행기관까지 거슬러 올라가며 Frequency·Unit·Historical Coverage·Metadata를 확인했습니다. API·CSV·SDMX·Bulk Download로 실제 수집이 가능한지도 직접 검증했습니다.",
+        },
+        {
+          label: "정리한 결과",
+          body: "단순히 데이터가 ‘있다’고 소개하는 페이지를 찾는 데서 끝내지 않고, 분석에 바로 사용할 수 있는 Primary Source와 대체 경로, 접근 비용과 제약까지 정리했습니다.",
+        },
+      ],
+    },
   },
   {
     id: "recognition",
     index: "02",
-    navLabel: "수상경력",
+    navLabel: "Recognition",
+    detailNavLabel: "Award History",
     label: "RECOGNITION",
     title: "Google AI Agent Challenge 2026",
     meta: "Excellence Award · 우수상",
-    ko: { label: "수상", title: "Google AI Agent Challenge 2026", meta: "Excellence Award · 우수상" },
+    ko: { detailNavLabel: "수상 이력", label: "수상", title: "Google AI Agent Challenge 2026", meta: "Excellence Award · 우수상" },
   },
   {
     id: "education",
     index: "03",
-    navLabel: "학력",
+    navLabel: "Education",
+    detailNavLabel: "Education",
     label: "EDUCATION",
     title: "AI Computer Engineering",
-    meta: "Handong Global University",
-    ko: { label: "학력", title: "AI 컴퓨터공학", meta: "한동글로벌대학교" },
+    meta: "Handong University",
+    ko: { detailNavLabel: "학력", label: "학력", title: "AI 컴퓨터공학", meta: "한동대학교" },
   },
   {
     id: "activity",
     index: "04",
-    navLabel: "학부 연구생",
+    navLabel: "T-LAB",
+    detailNavLabel: "Undergraduate Research",
     label: "ACTIVITY",
     title: "T-LAB",
     meta: "Technology Startup Advanced Lab",
-    ko: { label: "활동", title: "T-LAB", meta: "Technology Startup Advanced Lab" },
+    ko: { detailNavLabel: "학부 연구생", label: "활동", title: "T-LAB", meta: "Technology Startup Advanced Lab" },
   },
 ];
 
@@ -150,27 +251,27 @@ const siteCopy = {
     nav: { work: "Work", timeline: "Timeline", research: "Research", archive: "Archive", about: "About", connect: "Connect", main: "Main navigation" },
     hero: { signal: "LIVE SIGNAL", status: "CURIOUS / BUILDING", scroll: "SCROLL", intro: "An AI developer exploring the space between machine learning, practical software, and better ways to solve hard problems.", korean: "AI 아이디어를 실제로 작동하는 소프트웨어로 만듭니다." },
     about: { label: "CONTEXT", title: "Bridging the gap between raw capability and human intuition.", first: "I care about the moment an abstract AI idea becomes something a person can actually use. My work starts with technical curiosity and ends with a practical question: does this make the problem easier?", second: "새로운 기술을 배우는 데서 멈추지 않고, 누군가에게 도움이 되는 형태로 구현하는 과정을 좋아합니다." },
-    work: { label: "SELECTED WORK", focus: "FOCUS", focusValue: "AI · ML · PRACTICAL SYSTEMS", note: "Two selected repositories, documented as working evidence rather than a list of tools.", cta: "VIEW PROJECT BRIEF ↗", aria: "Open details for" },
-    timeline: { label: "TIMELINE", current: "CURRENT / 2026", intern: "Data Search Intern", education: "EDUCATION", major: "AI Computer Engineering", activity: "ACTIVITY", lab: "T-LAB", labDetail: "Technology Startup Advanced Lab", university: "Handong Global University", recognition: "RECOGNITION", award: "Google AI Agent Challenge 2026", awardDetail: "Excellence Award · 우수상", detailLabel: "DETAILS", detailsComing: "Detailed notes for this timeline entry will be added soon.", close: "Close timeline details", trigger: "Open timeline details", organization: "ORGANIZATION", previous: "PREVIOUS", next: "NEXT", profileAlt: "Temporary profile image" },
+    work: { label: "SELECTED WORK", focus: "FOCUS", focusValue: "AI · ML · PRACTICAL SYSTEMS", note: "Four pinned repositories, documented as working evidence rather than a list of tools.", cta: "VIEW PROJECT BRIEF ↗", aria: "Open details for" },
+    timeline: { label: "TIMELINE", current: "CURRENT / 2026", intern: "Data Search Intern", education: "EDUCATION", major: "AI Computer Engineering", activity: "ACTIVITY", lab: "T-LAB", labDetail: "Technology Startup Advanced Lab", university: "Handong University", recognition: "RECOGNITION", award: "Google AI Agent Challenge 2026", awardDetail: "Excellence Award · 우수상", detailLabel: "DETAILS", notesLabel: "NOTES", detailsComing: "Detailed notes for this timeline entry will be added soon.", close: "Close timeline details", trigger: "Open timeline details", previous: "PREVIOUS", next: "NEXT", profileAlt: "Temporary profile image" },
     research: { label: "RESEARCH", title: "Following the signal from paper to practice.", source: "SOURCE ↗" },
     archive: { label: "ARCHIVE", recognition: "AWARD DETAIL", award: "Google AI Agent Challenge 2026", awardDetail: "Excellence Award · 우수상. A selected recognition from the archive of work and learning.", problemSolving: "PROBLEM SOLVING", practice: "A record of steady practice.", manifesto: "MANIFESTO", manifestoText: "Design is not just how it looks and feels. It is how a technical system becomes clear enough to trust." },
     connect: { label: "CONNECT", title: "Let's make", emphasis: "something useful." },
     language: { label: "Language" },
-    dialog: { brief: "PROJECT BRIEF", close: "Close project details", role: "ROLE", stack: "STACK", signals: "KEY SIGNALS", source: "OPEN GITHUB REPOSITORY" },
+    dialog: { brief: "PROJECT BRIEF", close: "Close project details", context: "CONTEXT", pipeline: "PIPELINE", learning: "WHAT I LEARNED", role: "ROLE", stack: "STACK", signals: "KEY SIGNALS", source: "OPEN GITHUB REPOSITORY" },
     footer: { text: "© 2026 Myeongseong Kim. Engineered with curiosity.", back: "Back to top ↑" },
   },
   ko: {
-    nav: { work: "작업", timeline: "타임라인", research: "연구", archive: "아카이브", about: "소개", connect: "연결", main: "주요 메뉴" },
-    hero: { signal: "현재 신호", status: "호기심 / 만드는 중", scroll: "스크롤", intro: "머신러닝과 실용적인 소프트웨어 사이를 탐구하며, 어려운 문제를 더 나은 방식으로 풀어가는 AI 개발자입니다.", korean: "AI 아이디어를 실제로 작동하는 소프트웨어로 만듭니다." },
-    about: { label: "소개", title: "기술의 가능성과 사람의 직관 사이를 연결합니다.", first: "추상적인 AI 아이디어가 실제로 누군가가 사용할 수 있는 형태가 되는 순간에 관심이 있습니다. 기술적 호기심에서 시작해 ‘이것이 문제를 더 쉽게 만드는가?’라는 실용적인 질문으로 작업을 이어갑니다.", second: "새로운 기술을 배우는 데서 멈추지 않고, 누군가에게 도움이 되는 형태로 구현하는 과정을 좋아합니다." },
-    work: { label: "선택한 작업", focus: "집중 영역", focusValue: "AI · ML · 실용적인 시스템", note: "도구 목록이 아니라 실제로 작업한 증거가 되도록 두 개의 리포지토리를 기록했습니다.", cta: "프로젝트 브리프 보기 ↗", aria: "상세 내용 열기" },
-    timeline: { label: "타임라인", current: "현재 / 2026", intern: "데이터 검색 인턴", education: "학력", major: "AI 컴퓨터공학", activity: "활동", lab: "T-LAB", labDetail: "Technology Startup Advanced Lab", university: "한동글로벌대학교", recognition: "수상", award: "Google AI Agent Challenge 2026", awardDetail: "Excellence Award · 우수상", detailLabel: "세부 내용", detailsComing: "이 타임라인 항목의 상세 내용은 추후 추가할 예정입니다.", close: "타임라인 상세 닫기", trigger: "타임라인 상세 열기", organization: "소속", previous: "이전", next: "다음", profileAlt: "임시 프로필 이미지" },
-    research: { label: "연구", title: "논문에서 실천으로 이어지는 신호를 따라갑니다.", source: "원문 ↗" },
-    archive: { label: "기록", recognition: "수상 상세", award: "Google AI Agent Challenge 2026", awardDetail: "Excellence Award · 우수상. 작업과 배움의 기록 중 하나로 남긴 수상 이력입니다.", problemSolving: "문제 해결", practice: "꾸준한 연습의 기록입니다.", manifesto: "매니페스토", manifestoText: "디자인은 단지 보이고 느껴지는 방식이 아닙니다. 기술 시스템을 신뢰할 수 있을 만큼 명확하게 만드는 방식입니다." },
-    connect: { label: "연결", title: "유용한 것을", emphasis: "함께 만들어봐요." },
+    nav: { work: "Work", timeline: "Timeline", research: "Research", archive: "Archive", about: "About", connect: "Connect", main: "Main navigation" },
+    hero: { signal: "LIVE SIGNAL", status: "CURIOUS / BUILDING", scroll: "SCROLL", intro: "머신러닝을 실제로 쓸 수 있는 소프트웨어로 옮기고, 어려운 문제를 더 나은 방식으로 풀어가는 AI 개발자입니다.", korean: "AI 아이디어를 실제로 작동하는 소프트웨어로 만듭니다." },
+    about: { label: "CONTEXT", title: "기술의 가능성을 사람이 이해하고 쓸 수 있는 형태로 바꿉니다.", first: "추상적인 AI 아이디어가 누군가의 작업을 실제로 바꾸는 순간에 관심이 있습니다. 기술적 호기심에서 시작하지만, 마지막에는 늘 같은 질문으로 돌아옵니다. 이게 문제를 조금 더 쉽게 만드는가?", second: "새로운 기술을 배우는 데서 끝내지 않고, 직접 부딪히며 쓸모 있는 형태로 구현하는 과정을 좋아합니다." },
+    work: { label: "SELECTED WORK", focus: "FOCUS", focusValue: "AI · ML · PRACTICAL SYSTEMS", note: "도구를 나열하기보다, 어떤 문제를 어떻게 풀었는지 보여주는 pinned repository 네 개를 담았습니다.", cta: "VIEW PROJECT BRIEF ↗", aria: "Open details for" },
+    timeline: { label: "TIMELINE", current: "CURRENT / 2026", intern: "Data Search 인턴", education: "EDUCATION", major: "AI Computer Engineering", activity: "ACTIVITY", lab: "T-LAB", labDetail: "Technology Startup Advanced Lab", university: "한동대학교", recognition: "RECOGNITION", award: "Google AI Agent Challenge 2026", awardDetail: "Excellence Award · 우수상", detailLabel: "DETAILS", notesLabel: "NOTES", detailsComing: "이 항목에 대한 자세한 기록은 곧 업데이트할 예정입니다.", close: "Close timeline details", trigger: "Open timeline details", previous: "PREVIOUS", next: "NEXT", profileAlt: "Profile image" },
+    research: { label: "RESEARCH", title: "논문에서 얻은 signal을 실제 구현으로 이어갑니다.", source: "SOURCE ↗" },
+    archive: { label: "ARCHIVE", recognition: "AWARD DETAIL", award: "Google AI Agent Challenge 2026", awardDetail: "Excellence Award · 우수상. 작업과 학습의 흐름 속에 남겨둔 하나의 기록입니다.", problemSolving: "PROBLEM SOLVING", practice: "꾸준히 문제를 풀며 쌓아가는 기록입니다.", manifesto: "MANIFESTO", manifestoText: "디자인은 보기 좋은 표면만의 문제가 아닙니다. 기술 시스템을 충분히 명확하게 만들어, 사람들이 믿고 사용할 수 있게 하는 일입니다." },
+    connect: { label: "CONNECT", title: "쓸모 있는 것을", emphasis: "함께 만들어봅니다." },
     language: { label: "Language" },
-    dialog: { brief: "프로젝트 브리프", close: "프로젝트 상세 닫기", role: "역할", stack: "기술 스택", signals: "핵심 포인트", source: "GitHub 리포지토리 열기" },
-    footer: { text: "© 2026 Myeongseong Kim. 호기심으로 설계합니다.", back: "맨 위로 ↑" },
+    dialog: { brief: "PROJECT BRIEF", close: "Close project details", context: "CONTEXT", pipeline: "PIPELINE", learning: "WHAT I LEARNED", role: "ROLE", stack: "STACK", signals: "KEY SIGNALS", source: "OPEN GITHUB REPOSITORY" },
+    footer: { text: "© 2026 Myeongseong Kim. 호기심으로 설계하고, 직접 검증합니다.", back: "Back to top ↑" },
   },
 } as const;
 
@@ -597,6 +698,8 @@ export default function Home() {
   const selectedTimelineIndex = selectedTimelineItem ? timelineItems.findIndex((item) => item.id === selectedTimelineItem.id) : -1;
   const previousTimelineItem = selectedTimelineIndex >= 0 ? timelineItems[(selectedTimelineIndex - 1 + timelineItems.length) % timelineItems.length] : null;
   const nextTimelineItem = selectedTimelineIndex >= 0 ? timelineItems[(selectedTimelineIndex + 1) % timelineItems.length] : null;
+  const previousTimelineCopy = previousTimelineItem ? language === "ko" ? previousTimelineItem.ko : previousTimelineItem : null;
+  const nextTimelineCopy = nextTimelineItem ? language === "ko" ? nextTimelineItem.ko : nextTimelineItem : null;
 
   const handleSectionNavigation = useCallback((event: MouseEvent<HTMLAnchorElement>, href: string) => {
     if (!href.startsWith("#")) return;
@@ -841,16 +944,28 @@ export default function Home() {
                 <div className="timeline-focus-copy-grid">
                   <div>
                     <span className="mono-label"><span>{selectedTimelineItem.index}</span> / {selectedTimelineCopy.label}</span>
-                    <h2 id="timeline-focus-title">{selectedTimelineCopy.title}</h2>
-                    <p className="timeline-focus-meta">{selectedTimelineCopy.meta}</p>
-                    <div className="timeline-focus-detail">
-                      <span className="mono-label">{t.timeline.detailLabel}</span>
+                    <div className="timeline-focus-heading">
+                      <h2 id="timeline-focus-title">{selectedTimelineCopy.title}</h2>
+                      <p className="timeline-focus-meta">{selectedTimelineCopy.meta}</p>
+                    </div>
+                    <div className={selectedTimelineCopy.noteSections ? "timeline-focus-detail timeline-focus-notes" : "timeline-focus-detail"}>
+                    <span className="mono-label">{selectedTimelineCopy.noteSections ? t.timeline.notesLabel : t.timeline.detailLabel}</span>
+                    {selectedTimelineCopy.noteSections ? (
+                      <div className="timeline-note-list">
+                        {selectedTimelineCopy.noteSections.map((section) => (
+                          <article className="timeline-note" key={section.label}>
+                            <h3>{section.label}</h3>
+                            <p>{section.body}</p>
+                          </article>
+                        ))}
+                      </div>
+                    ) : (
                       <p>{t.timeline.detailsComing}</p>
+                    )}
                     </div>
                   </div>
                   {selectedTimelineItem.id === "current" && (
                     <div className="timeline-focus-company">
-                      <span className="mono-label">{t.timeline.organization}</span>
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img src="/profile/impactive-ai-logo.png" alt="Impactive-AI logo" />
                     </div>
@@ -859,9 +974,9 @@ export default function Home() {
               </div>
             </div>
             <div className="timeline-focus-nav" aria-label="Timeline item navigation">
-              <button type="button" onClick={() => navigateTimeline(-1)} aria-label={previousTimelineItem ? `${t.timeline.trigger}: ${previousTimelineItem.navLabel}` : t.timeline.previous}><span aria-hidden="true">←</span> {previousTimelineItem?.navLabel}</button>
-              <span>{selectedTimelineItem.index} / 04</span>
-              <button type="button" onClick={() => navigateTimeline(1)} aria-label={nextTimelineItem ? `${t.timeline.trigger}: ${nextTimelineItem.navLabel}` : t.timeline.next}>{nextTimelineItem?.navLabel} <span aria-hidden="true">→</span></button>
+              <button type="button" onClick={() => navigateTimeline(-1)} aria-label={previousTimelineCopy ? `${t.timeline.trigger}: ${previousTimelineCopy.detailNavLabel}` : t.timeline.previous}><span aria-hidden="true">←</span> {previousTimelineCopy?.detailNavLabel}</button>
+              <span>{selectedTimelineCopy.detailNavLabel} · {selectedTimelineItem.index} / 04</span>
+              <button type="button" onClick={() => navigateTimeline(1)} aria-label={nextTimelineCopy ? `${t.timeline.trigger}: ${nextTimelineCopy.detailNavLabel}` : t.timeline.next}>{nextTimelineCopy?.detailNavLabel} <span aria-hidden="true">→</span></button>
             </div>
           </section>
         </div>
@@ -878,6 +993,31 @@ export default function Home() {
               <span className="mono-label">{selectedProjectCopy?.label}</span>
               <h2 id="project-dialog-title">{selectedProjectCopy?.title}</h2>
               <p className="project-dialog-lede">{selectedProjectCopy?.detail}</p>
+              {selectedProjectCopy?.story && (
+                <div className="project-dialog-story">
+                  <span className="mono-label">{t.dialog.context}</span>
+                  <p>{selectedProjectCopy.story}</p>
+                </div>
+              )}
+              {selectedProjectCopy?.pipeline && (
+                <div className="project-dialog-pipeline">
+                  <span className="mono-label">{t.dialog.pipeline}</span>
+                  <ol>
+                    {selectedProjectCopy.pipeline.map((step, index) => (
+                      <li key={step}>
+                        <span>{String(index + 1).padStart(2, "0")}</span>
+                        <strong>{step}</strong>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              )}
+              {selectedProjectCopy?.learning && (
+                <div className="project-dialog-learning">
+                  <span className="mono-label">{t.dialog.learning}</span>
+                  <p>{selectedProjectCopy.learning}</p>
+                </div>
+              )}
               <div className="project-dialog-meta">
                 <div>
                   <span className="mono-label">{t.dialog.role}</span>
