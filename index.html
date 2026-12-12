@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07080a">
+  <meta name="description" content="AI 개발자 김명성의 포트폴리오. 머신러닝, 컴퓨터 비전, 소프트웨어 프로젝트와 GitHub 활동, 이력을 소개합니다.">
+  <meta property="og:title" content="김명성 · Myeongseong Kim — AI Developer">
+  <meta property="og:description" content="머신러닝과 컴퓨터 비전으로 일상의 문제를 해결하는 개발자 김명성입니다.">
+  <meta property="og:url" content="https://prestige-kim.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://prestige-kim.github.io/og.jpg">
+  <link rel="canonical" href="https://prestige-kim.github.io/">
+  <link rel="icon" type="image/svg+xml" href="/mark.svg">
+  <title>김명성 · Myeongseong Kim — AI Developer</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <a href="#projects" class="skip" data-ko="본문으로 이동" data-en="Skip to projects">본문으로 이동</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#about" aria-label="Myeongseong Kim"><img src="/mark.svg" width="51" height="30" alt="MK"></a>
+      <nav id="menu" aria-label="Menu">
+        <a class="active" href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#activity">Activity</a>
+        <a href="#experience">Experience</a>
+      </nav>
+      <div class="actions">
+        <div class="languages">
+          <button id="lang" aria-label="Language" aria-expanded="false" aria-controls="languages"><i data-icon="globe"></i><span>KO</span><i data-icon="chevron"></i></button>
+          <div id="languages" hidden>
+            <button lang="ko" data-locale="ko">한국어</button>
+            <button lang="en" data-locale="en">English</button>
+          </div>
+        </div>
+        <a class="contact-link" href="#contact">Contact <i data-icon="up-right"></i></a>
+        <button id="toggle" aria-label="Menu" aria-controls="menu" aria-expanded="false"><i data-icon="menu"></i></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="about" class="wrap">
+      <div id="visual" data-composition-id="field" data-duration="48">
+        <div id="current" class="clip" data-start="0" data-duration="16" data-label="01 · Current"></div>
+        <div id="wave" class="clip" data-start="16" data-duration="16" data-label="02 · Wave"></div>
+        <div id="orbit" class="clip" data-start="32" data-duration="16" data-label="03 · Orbit"></div>
+        <canvas aria-hidden="true"></canvas>
+      </div>
+      <div class="intro">
+        <div class="role"><b></b>AI Developer</div>
+        <h1>Myeongseong<br>Kim<span>.</span></h1>
+        <p data-ko="머신러닝과 컴퓨터 비전으로 일상의 문제를 해결하는" data-en="I’m an AI developer building practical tools with">머신러닝과 컴퓨터 비전으로 일상의 문제를 해결하는</p>
+        <p data-ko="AI 개발자 김명성입니다." data-en="machine learning and computer vision.">AI 개발자 김명성입니다.</p>
+        <div class="social">
+          <a href="https://github.com/prestige-kim" target="_blank" rel="noopener"><i data-icon="github"></i>GitHub <i data-icon="up-right"></i></a>
+          <a href="https://www.linkedin.com/in/myeongseong-kim-b87038402" target="_blank" rel="noopener"><i data-icon="linkedin"></i>LinkedIn <i data-icon="up-right"></i></a>
+          <a href="mailto:proudchris@icloud.com"><i data-icon="mail"></i>Email <i data-icon="up-right"></i></a>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <a href="#projects" class="scroll"><i data-icon="down"></i>Scroll</a>
+        <div id="controls">
+          <button id="play" aria-label="Pause"><i data-icon="pause"></i></button>
+          <div class="tracks"></div>
+          <span id="scene-name"><b>01</b> / 03</span>
+        </div>
+      </div>
+    </section>
+    <section class="wrap block" id="projects">
+      <div class="section-title">
+        <h2>Selected Projects</h2>
+        <button id="browse"><i data-icon="repo"></i><span data-ko="모든 저장소" data-en="All repositories">모든 저장소</span> <small></small><i data-icon="right"></i></button>
+      </div>
+      <div id="cards"></div>
+    </section>
+    <section class="wrap block" id="activity"></section>
+    <section class="wrap block" id="experience"></section>
+  </main>
+  <footer class="wrap block" id="contact"></footer>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
