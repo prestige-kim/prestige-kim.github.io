@@ -6,6 +6,12 @@
 
 머신러닝·컴퓨터 비전 프로젝트와 개발 기록을 한곳에 모았습니다. 첫 화면의 조형물은 지난 12개월의 GitHub 기여 기록으로 만듭니다. 한 주에 두 장의 판을 배치하고 기여량에 따라 길이를 조절합니다. 판에 마우스를 올리거나 터치하면 해당 주의 기간과 기여 횟수를 확인할 수 있습니다. 키보드는 화살표와 Home, End를 지원합니다.
 
+## 프로젝트 바로가기
+
+[SPOTLINE](https://prestige-kim.github.io/?lang=ko#project/SPOTLINE_statistical_analysis_model) · [Shirt Finder](https://prestige-kim.github.io/?lang=ko#project/CV_Term_Project) · [DoIt](https://prestige-kim.github.io/?lang=ko#project/DoIt) · [claude-mods](https://prestige-kim.github.io/?lang=ko#project/claude-mods)
+
+프로젝트를 열고 **링크 복사**를 누르면 현재 언어가 포함된 주소를 복사합니다. 주소는 저장소 이름으로 연결되므로 고정 순서를 바꾸거나 고정을 해제해도 유효합니다. 저장소가 비공개로 바뀌거나 삭제되면 다음 동기화 이후에는 홈페이지가 열립니다.
+
 ## 콘텐츠 관리
 
 | 바꾸고 싶은 내용 | 수정할 곳 | 반영 방식 |

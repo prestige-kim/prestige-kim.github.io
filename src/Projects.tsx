@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
-import { featured, selected, stable, type Repo } from './data/site'
+import data, { featured, selected, stable, type Repo } from './data/site'
 import { stories } from './data/projects'
 import { Dialog, Icon, type Lang } from './ui'
+import { projectForHash, projectHash, projectURL } from './projectLink'
 
 type Props = { lang: Lang; paused: boolean }
 export const projectCount = selected.length
@@ -52,6 +53,49 @@ function ProjectArt({ repo, lang, paused }: Props & { repo: Repo }) {
   return <span aria-hidden="true" className="story-art" data-repo={repo.name} ref={holder} />
 }
 
+function ShareLink({ repo, lang }: { repo: Repo; lang: Lang }) {
+  const ko = lang === 'ko'
+  const [status, setStatus] = useState<'idle' | 'copied' | 'manual'>('idle')
+  const field = useRef<HTMLInputElement>(null)
+  useEffect(() => {
+    if (status === 'manual') {
+      field.current?.select()
+    }
+    if (status !== 'copied') return
+    const timer = setTimeout(() => setStatus('idle'), 2300)
+    return () => clearTimeout(timer)
+  }, [status])
+  const url = projectURL(location.origin, lang, repo.name)
+  const label = ko ? '링크 복사' : 'Copy link'
+  async function copy() {
+    try {
+      await navigator.clipboard.writeText(url)
+      setStatus('copied')
+    } catch {
+      setStatus('manual')
+      field.current?.select()
+    }
+  }
+  return (
+    <>
+      <button type="button" className="copy-project" onClick={copy}>
+        <Icon name={status === 'copied' ? 'check' : 'copy'} size={16} />
+        <span role="status">{status === 'copied' ? (ko ? '복사 완료' : 'Copied') : label}</span>
+      </button>
+      {status === 'manual' && (
+        <input
+          className="project-url"
+          readOnly
+          value={url}
+          ref={field}
+          onFocus={(e) => e.target.select()}
+          aria-label={ko ? '이 링크를 복사하세요' : 'Copy this link'}
+        />
+      )}
+    </>
+  )
+}
+
 function Brief({
   repo,
   lang,
@@ -67,9 +111,12 @@ function Brief({
     <Dialog close={close} title={name} label={ko ? '프로젝트 닫기' : 'Close project'} variant="brief">
       <ProjectArt repo={repo} lang={lang} paused={paused} />
       <div className="brief-copy">
-        <p className="eyebrow">
-          {story?.field || repo.language || 'GitHub'} / {repo.createdAt.slice(0, 4)}
-        </p>
+        <div className="brief-meta">
+          <p className="eyebrow">
+            {story?.field || repo.language || 'GitHub'} / {repo.createdAt.slice(0, 4)}
+          </p>
+          <ShareLink repo={repo} lang={lang} />
+        </div>
         <h2>{name}</h2>
         {story ? (
           <>
@@ -115,7 +162,59 @@ function Brief({
 }
 
 export function Projects({ lang, paused }: Props) {
-  const [active, setActive] = useState<number | null>(null)
+  const [active, setActive] = useState<Repo | null>(null)
+  // The browser may move focus to the fragment target after the native
+  // dialog closes. Restore the original card once navigation has settled.
+  const trigger = useRef<HTMLButtonElement | null>(null)
+  const wasOpen = useRef(false)
+  useEffect(() => {
+    if (active) {
+      wasOpen.current = true
+      return
+    }
+    if (!wasOpen.current) return
+    wasOpen.current = false
+    const frame = requestAnimationFrame(() => {
+      if (trigger.current?.isConnected && !document.querySelector('dialog[open]')) {
+        trigger.current.focus({ preventScroll: true })
+      }
+    })
+    return () => cancelAnimationFrame(frame)
+  }, [active])
+  useEffect(() => {
+    const sync = () => setActive(projectForHash(location.hash, data.repos))
+    sync()
+    window.addEventListener('hashchange', sync)
+    window.addEventListener('popstate', sync)
+    return () => {
+      window.removeEventListener('hashchange', sync)
+      window.removeEventListener('popstate', sync)
+    }
+  }, [])
+  function open(repo: Repo) {
+    // Cycling between projects occupies one Back step, including mobile swipes.
+    if (active)
+      history.replaceState(
+        { projectOverlay: history.state?.projectOverlay === true },
+        '',
+        projectHash(repo.name),
+      )
+    else history.pushState({ projectOverlay: true }, '', projectHash(repo.name))
+    setActive(repo)
+  }
+  function close() {
+    if (history.state?.projectOverlay === true) {
+      history.back()
+    } else {
+      // A direct visit may have started outside the site.
+      history.replaceState({}, '', '#work')
+      setActive(null)
+      requestAnimationFrame(() => {
+        document.getElementById('work')?.scrollIntoView({ behavior: 'instant' })
+        document.getElementById('work-title')?.focus({ preventScroll: true })
+      })
+    }
+  }
   const ko = lang === 'ko'
   if (!projectCount)
     return (
@@ -129,7 +228,7 @@ export function Projects({ lang, paused }: Props) {
   return (
     <section id="work" className="wrap work" aria-labelledby="work-title">
       <div className="section-heading">
-        <h2 className="section-title" id="work-title" lang="en">
+        <h2 className="section-title" id="work-title" tabIndex={-1} lang="en">
           {featured.length ? 'Selected work' : 'Recent work'}
           <sup>({digits(projectCount)})</sup>
         </h2>
@@ -139,7 +238,7 @@ export function Projects({ lang, paused }: Props) {
         </a>
       </div>
       <ul className="projects">
-        {selected.map((repo, i) => {
+        {selected.map((repo) => {
           const story = Object.hasOwn(stories, repo.name) ? stories[repo.name] : undefined
           const title = story?.name || repo.name
           return (
@@ -147,7 +246,10 @@ export function Projects({ lang, paused }: Props) {
               <button
                 className="project-button"
                 type="button"
-                onClick={() => setActive(i)}
+                onClick={(event) => {
+                  trigger.current = event.currentTarget
+                  open(repo)
+                }}
                 aria-haspopup="dialog"
               >
                 <span className="art-box">
@@ -173,12 +275,12 @@ export function Projects({ lang, paused }: Props) {
       </ul>
       {active !== null && (
         <Brief
-          key={active}
-          repo={selected[active]}
+          key={active.name}
+          repo={active}
           lang={lang}
           paused={paused}
-          close={() => setActive(null)}
-          next={() => setActive((active + 1) % projectCount)}
+          close={close}
+          next={() => open(selected[(selected.indexOf(active) + 1) % projectCount])}
         />
       )}
     </section>

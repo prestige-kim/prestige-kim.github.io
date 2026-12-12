@@ -1211,3 +1211,45 @@ html {
     scroll-padding-top: 80px;
   }
 }
+
+.brief-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  margin: -10px 0 10px;
+}
+.brief-meta .eyebrow {
+  overflow-wrap: anywhere;
+}
+.copy-project {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 42px;
+  font-weight: 520;
+  font-size: 14px;
+  color: var(--subtext);
+}
+.copy-project:hover {
+  color: #b43212;
+}
+.project-url {
+  width: 100%;
+  min-width: 0;
+  padding: 10px;
+  font: 16px var(--mono);
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--hairline);
+  border-radius: 6px;
+}
+@media (max-width: 520px) {
+  .brief-meta .eyebrow {
+    font-size: 11px;
+  }
+  .copy-project {
+    font-size: 13px;
+  }
+}
