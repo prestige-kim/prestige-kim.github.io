@@ -598,13 +598,16 @@ details p,
   font-variant-numeric: tabular-nums;
   letter-spacing: 0;
 }
+/* Keep the newest week in view on narrow screens, retaining chronological DOM order. */
 .calendar {
+  direction: rtl;
   overflow-x: auto;
   scrollbar-width: thin;
   scrollbar-color: #383c4b transparent;
   padding-bottom: 10px;
 }
 .calendar > div {
+  direction: ltr;
   min-width: 740px;
 }
 .months,

@@ -68,7 +68,7 @@ export function calendar({ days, total }, lang) {
   const months = days
     .map(({ date }, i) => {
       const month = Number(date.slice(5, 7))
-      if (i % 7 || month === previousMonth || i > days.length - 15) return ''
+      if (i % 7 || month === previousMonth || i / 7 >= weeks - 1) return ''
       previousMonth = month
       const title = ko
         ? month + '월'
@@ -77,7 +77,7 @@ export function calendar({ days, total }, lang) {
     })
     .join('')
   return `<div class="chart">
-    <div class="chart-caption"><div><strong>${total.toLocaleString('en')}</strong> ${ko ? '기여' : 'contributions'}</div>
+    <div class="chart-caption"><div>${ko ? '기여 ' : ''}<strong>${total.toLocaleString('en')}</strong>${ko ? '건' : ' contributions'}</div>
       <span>${days[0].date} – ${days.at(-1).date}</span>
     </div>
     <div class="calendar" style="--weeks:${weeks}"><div>

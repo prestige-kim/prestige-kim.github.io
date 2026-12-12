@@ -104,6 +104,11 @@ try {
     assert.equal(overflow, false, 'Unexpected horizontal scroll at ' + width)
     if ([1280, 768, 390, 320].includes(width)) await snap('viewport-' + width)
   }
+  assert.ok(await page.evaluate(() => {
+    const chart = document.querySelector('.calendar').getBoundingClientRect()
+    const latest = document.querySelector('.days button:last-child').getBoundingClientRect()
+    return latest.left >= chart.left && latest.right <= chart.right + 1
+  }), 'The latest contribution should stay visible on mobile')
   await snap('mobile', true)
   await click('#toggle')
   await click('nav a[href="#projects"]')

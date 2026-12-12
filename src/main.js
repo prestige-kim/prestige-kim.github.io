@@ -72,8 +72,6 @@ window.addEventListener('resize', track)
 function chartEvents() {
   const grid = $('.days')
   const output = $('.chart-base output')
-  const calendar = $('.calendar')
-  calendar.scrollLeft = calendar.scrollWidth
   function select(cell) {
     if (!cell.matches('button')) return
     const old = grid.querySelector('[tabindex="0"]')
