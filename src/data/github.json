@@ -1,7 +1,38 @@
 {
   "login": "prestige-kim",
-  "updatedAt": "2026-12-12T12:33:17.087Z",
+  "updatedAt": "2026-12-12T13:12:25.177Z",
   "repos": [
+    {
+      "name": "prestige-kim.github.io",
+      "url": "https://github.com/prestige-kim/prestige-kim.github.io",
+      "description": "포트폴리오 웹 사이트입니다. 지속적으로 업데이트 중에 있습니다.",
+      "homepage": "",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "pushedAt": "2026-12-12T12:49:47Z",
+      "createdAt": "2026-08-04T01:18:11Z",
+      "topics": [],
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 63113
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 27152
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 6609
+        }
+      ]
+    },
     {
       "name": "CV_Term_Project",
       "url": "https://github.com/prestige-kim/CV_Term_Project",
@@ -14,7 +45,39 @@
       "archived": false,
       "pushedAt": "2026-12-11T13:36:19Z",
       "createdAt": "2026-11-11T14:55:15Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 176350
+        },
+        {
+          "name": "C++",
+          "color": "#f34b7d",
+          "bytes": 45260
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 24212
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 14731
+        },
+        {
+          "name": "CMake",
+          "color": "#DA3434",
+          "bytes": 1485
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 606
+        }
+      ]
     },
     {
       "name": "claude-mods",
@@ -28,7 +91,19 @@
       "archived": false,
       "pushedAt": "2026-12-11T11:13:30Z",
       "createdAt": "2026-12-09T11:21:47Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 91466
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 52415
+        }
+      ]
     },
     {
       "name": "DoIt",
@@ -42,7 +117,49 @@
       "archived": false,
       "pushedAt": "2026-12-11T11:07:27Z",
       "createdAt": "2026-11-06T14:09:14Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "Swift",
+          "color": "#F05138",
+          "bytes": 623826
+        },
+        {
+          "name": "C#",
+          "color": "#7355dd",
+          "bytes": 337932
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 138242
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 59434
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 57460
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 54818
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 31044
+        },
+        {
+          "name": "NSIS",
+          "color": "#8b949e",
+          "bytes": 10405
+        }
+      ]
     },
     {
       "name": "sprout-improved",
@@ -56,7 +173,24 @@
       "archived": false,
       "pushedAt": "2026-12-09T09:36:49Z",
       "createdAt": "2026-11-23T06:44:52Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 52216
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 912
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 465
+        }
+      ]
     },
     {
       "name": "week13_starter_project",
@@ -70,7 +204,24 @@
       "archived": false,
       "pushedAt": "2026-11-23T01:48:35Z",
       "createdAt": "2026-11-23T00:32:00Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 7754
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 6158
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 453
+        }
+      ]
     },
     {
       "name": "week12_starter_project",
@@ -84,7 +235,24 @@
       "archived": false,
       "pushedAt": "2026-11-20T11:20:09Z",
       "createdAt": "2026-11-16T00:33:58Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 7363
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 2561
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 302
+        }
+      ]
     },
     {
       "name": "week11_sample_project",
@@ -98,7 +266,24 @@
       "archived": false,
       "pushedAt": "2026-11-13T00:49:51Z",
       "createdAt": "2026-11-09T00:26:02Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 7182
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 5494
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 267
+        }
+      ]
     },
     {
       "name": "codex-office",
@@ -112,7 +297,29 @@
       "archived": false,
       "pushedAt": "2026-10-26T03:42:03Z",
       "createdAt": "2026-10-25T06:21:07Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 165391
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 102169
+        },
+        {
+          "name": "Swift",
+          "color": "#F05138",
+          "bytes": 19788
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 296
+        }
+      ]
     },
     {
       "name": "prestige-kim",
@@ -126,21 +333,44 @@
       "archived": false,
       "pushedAt": "2026-10-18T09:17:31Z",
       "createdAt": "2026-06-07T08:22:08Z",
-      "topics": []
+      "topics": [],
+      "languages": []
     },
     {
       "name": "moonbangoo",
       "url": "https://github.com/prestige-kim/moonbangoo",
       "description": "",
       "homepage": "",
-      "language": "",
+      "language": "TypeScript",
       "stars": 0,
       "forks": 0,
       "fork": true,
       "archived": false,
       "pushedAt": "2026-10-18T08:57:36Z",
       "createdAt": "2026-09-25T12:34:07Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 130515
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 36398
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 19731
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 9694
+        }
+      ]
     },
     {
       "name": "moonbangoo_PinBall",
@@ -154,7 +384,24 @@
       "archived": false,
       "pushedAt": "2026-10-18T04:22:35Z",
       "createdAt": "2026-10-02T15:14:07Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 1090779
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 403855
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 1509
+        }
+      ]
     },
     {
       "name": "Paper_Study",
@@ -168,7 +415,8 @@
       "archived": false,
       "pushedAt": "2026-10-02T05:37:07Z",
       "createdAt": "2026-10-02T04:45:47Z",
-      "topics": []
+      "topics": [],
+      "languages": []
     },
     {
       "name": "PIM-P_codex",
@@ -182,21 +430,19 @@
       "archived": false,
       "pushedAt": "2026-10-02T01:36:02Z",
       "createdAt": "2026-10-01T11:16:11Z",
-      "topics": []
-    },
-    {
-      "name": "prestige-kim.github.io",
-      "url": "https://github.com/prestige-kim/prestige-kim.github.io",
-      "description": "포트폴리오 웹 사이트입니다. 지속적으로 업데이트 중에 있습니다.",
-      "homepage": "",
-      "language": "TypeScript",
-      "stars": 1,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "pushedAt": "2026-08-28T00:01:10Z",
-      "createdAt": "2026-08-04T01:18:11Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 101928
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 35286
+        }
+      ]
     },
     {
       "name": "cody-usage-overlay",
@@ -210,7 +456,34 @@
       "archived": false,
       "pushedAt": "2026-08-26T00:28:42Z",
       "createdAt": "2026-08-10T07:07:33Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "Swift",
+          "color": "#F05138",
+          "bytes": 123886
+        },
+        {
+          "name": "C#",
+          "color": "#7355dd",
+          "bytes": 85881
+        },
+        {
+          "name": "PowerShell",
+          "color": "#012456",
+          "bytes": 12732
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 7133
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 4892
+        }
+      ]
     },
     {
       "name": "goHome",
@@ -224,7 +497,29 @@
       "archived": false,
       "pushedAt": "2026-08-25T00:09:59Z",
       "createdAt": "2026-08-19T00:44:04Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "Swift",
+          "color": "#F05138",
+          "bytes": 238979
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 36113
+        },
+        {
+          "name": "Ruby",
+          "color": "#701516",
+          "bytes": 35875
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 32911
+        }
+      ]
     },
     {
       "name": "checkBD",
@@ -238,7 +533,39 @@
       "archived": false,
       "pushedAt": "2026-08-11T05:53:13Z",
       "createdAt": "2026-08-07T04:44:14Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 184183
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 105451
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 26458
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 4414
+        },
+        {
+          "name": "Mako",
+          "color": "#7e858d",
+          "bytes": 593
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 451
+        }
+      ]
     },
     {
       "name": "Analysis_of_ML_Papers",
@@ -252,7 +579,8 @@
       "archived": false,
       "pushedAt": "2026-07-30T00:47:21Z",
       "createdAt": "2026-07-30T00:20:01Z",
-      "topics": []
+      "topics": [],
+      "languages": []
     },
     {
       "name": "ML_Modeling",
@@ -266,7 +594,19 @@
       "archived": false,
       "pushedAt": "2026-07-29T00:31:28Z",
       "createdAt": "2026-07-09T00:07:20Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "Jupyter Notebook",
+          "color": "#DA5B0B",
+          "bytes": 1417227
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 15639
+        }
+      ]
     },
     {
       "name": "ML_summer_practice",
@@ -280,21 +620,45 @@
       "archived": false,
       "pushedAt": "2026-06-30T13:45:10Z",
       "createdAt": "2026-06-24T04:11:18Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "Jupyter Notebook",
+          "color": "#DA5B0B",
+          "bytes": 2118458
+        }
+      ]
     },
     {
       "name": "Futuristic-Data-Visualization-Dashboard",
       "url": "https://github.com/prestige-kim/Futuristic-Data-Visualization-Dashboard",
       "description": "An interactive analytics dashboard for exploring CSV data with modern charts, 3D visuals, and AI-powered insights.  Live Demo | React + Vite + Tailwind + Three.js",
       "homepage": "https://futuristic-data-visualization-dashb.vercel.app/",
-      "language": "",
+      "language": "JavaScript",
       "stars": 0,
       "forks": 0,
       "fork": true,
       "archived": false,
       "pushedAt": "2026-06-11T12:43:44Z",
       "createdAt": "2026-11-05T02:36:35Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 79704
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 742
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 369
+        }
+      ]
     },
     {
       "name": "SPOTLINE_statistical_analysis_model",
@@ -308,7 +672,19 @@
       "archived": false,
       "pushedAt": "2026-06-04T10:48:37Z",
       "createdAt": "2026-05-31T09:18:26Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "Jupyter Notebook",
+          "color": "#DA5B0B",
+          "bytes": 41097
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 8009
+        }
+      ]
     },
     {
       "name": "Logic-Design",
@@ -322,7 +698,14 @@
       "archived": false,
       "pushedAt": "2026-05-29T11:12:43Z",
       "createdAt": "2026-05-25T13:21:37Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "Java",
+          "color": "#b07219",
+          "bytes": 21177
+        }
+      ]
     },
     {
       "name": "Kiwi-deploy",
@@ -336,7 +719,14 @@
       "archived": false,
       "pushedAt": "2026-04-27T16:10:24Z",
       "createdAt": "2026-04-25T07:39:45Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 50201
+        }
+      ]
     },
     {
       "name": "PS_practice_Cpp",
@@ -350,7 +740,14 @@
       "archived": false,
       "pushedAt": "2026-04-21T11:44:02Z",
       "createdAt": "2026-04-06T15:02:08Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "C++",
+          "color": "#f34b7d",
+          "bytes": 2087
+        }
+      ]
     },
     {
       "name": "ProgrammingStudio-HW",
@@ -364,21 +761,50 @@
       "archived": false,
       "pushedAt": "2026-03-06T15:39:09Z",
       "createdAt": "2026-03-06T15:21:30Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "C",
+          "color": "#555555",
+          "bytes": 4844
+        }
+      ]
     },
     {
       "name": "Image-Classification-with-React-and-Tensorflow-js",
       "url": "https://github.com/prestige-kim/Image-Classification-with-React-and-Tensorflow-js",
       "description": "A simple image classification app created using tensorflow-js and react. The app uses the pre-built MobileNet v2 model for image classification without going through any additional training process.",
       "homepage": "https://sauravmishra1710.github.io/Image-Classification-with-React-and-Tensorflow-js/",
-      "language": "",
+      "language": "JavaScript",
       "stars": 0,
       "forks": 0,
       "fork": true,
       "archived": false,
       "pushedAt": "2023-09-23T05:23:52Z",
       "createdAt": "2026-11-05T01:56:24Z",
-      "topics": []
+      "topics": [],
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 6845
+        },
+        {
+          "name": "SCSS",
+          "color": "#c6538c",
+          "bytes": 3493
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 1721
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 394
+        }
+      ]
     }
   ],
   "pinned": [
@@ -387,8 +813,116 @@
     "DoIt",
     "claude-mods"
   ],
+  "releases": [
+    {
+      "url": "https://github.com/prestige-kim/DoIt/releases/tag/v1.0.4-15",
+      "name": "DoIt 1.0.4",
+      "repo": "DoIt",
+      "tag": "v1.0.4-15",
+      "date": "2026-12-11T11:07:09Z",
+      "prerelease": false
+    },
+    {
+      "url": "https://github.com/prestige-kim/DoIt/releases/tag/v1.0.3-14",
+      "name": "DoIt 1.0.3",
+      "repo": "DoIt",
+      "tag": "v1.0.3-14",
+      "date": "2026-11-17T18:46:01Z",
+      "prerelease": false
+    },
+    {
+      "url": "https://github.com/prestige-kim/DoIt/releases/tag/v1.0.2-13",
+      "name": "DoIt 1.0.2",
+      "repo": "DoIt",
+      "tag": "v1.0.2-13",
+      "date": "2026-11-11T03:31:57Z",
+      "prerelease": false
+    },
+    {
+      "url": "https://github.com/prestige-kim/DoIt/releases/tag/v1.0.1-12",
+      "name": "DoIt 1.0.1",
+      "repo": "DoIt",
+      "tag": "v1.0.1-12",
+      "date": "2026-11-10T12:16:27Z",
+      "prerelease": false
+    },
+    {
+      "url": "https://github.com/prestige-kim/DoIt/releases/tag/v1.0.0-11",
+      "name": "DoIt 1.0.0",
+      "repo": "DoIt",
+      "tag": "v1.0.0-11",
+      "date": "2026-11-10T07:46:53Z",
+      "prerelease": false
+    },
+    {
+      "url": "https://github.com/prestige-kim/cody-usage-overlay/releases/tag/v0.3.0",
+      "name": "Cody Usage Overlay v0.3.0",
+      "repo": "cody-usage-overlay",
+      "tag": "v0.3.0",
+      "date": "2026-08-26T00:20:47Z",
+      "prerelease": true
+    },
+    {
+      "url": "https://github.com/prestige-kim/cody-usage-overlay/releases/tag/v0.2.4",
+      "name": "Cody Usage Overlay v0.2.4",
+      "repo": "cody-usage-overlay",
+      "tag": "v0.2.4",
+      "date": "2026-08-24T00:46:42Z",
+      "prerelease": true
+    },
+    {
+      "url": "https://github.com/prestige-kim/cody-usage-overlay/releases/tag/v0.2.3",
+      "name": "Cody Usage Overlay v0.2.3",
+      "repo": "cody-usage-overlay",
+      "tag": "v0.2.3",
+      "date": "2026-08-24T00:33:33Z",
+      "prerelease": true
+    },
+    {
+      "url": "https://github.com/prestige-kim/cody-usage-overlay/releases/tag/v0.2.2",
+      "name": "Cody Usage Overlay v0.2.2",
+      "repo": "cody-usage-overlay",
+      "tag": "v0.2.2",
+      "date": "2026-08-21T00:32:52Z",
+      "prerelease": true
+    },
+    {
+      "url": "https://github.com/prestige-kim/cody-usage-overlay/releases/tag/v0.2.1",
+      "name": "Cody Usage Overlay v0.2.1",
+      "repo": "cody-usage-overlay",
+      "tag": "v0.2.1",
+      "date": "2026-08-14T04:05:11Z",
+      "prerelease": true
+    },
+    {
+      "url": "https://github.com/prestige-kim/cody-usage-overlay/releases/tag/v0.2.0",
+      "name": "Cody Usage Overlay v0.2.0",
+      "repo": "cody-usage-overlay",
+      "tag": "v0.2.0",
+      "date": "2026-08-13T08:24:00Z",
+      "prerelease": true
+    },
+    {
+      "url": "https://github.com/prestige-kim/cody-usage-overlay/releases/tag/v0.1.5",
+      "name": "Cody Usage Overlay v0.1.5",
+      "repo": "cody-usage-overlay",
+      "tag": "v0.1.5",
+      "date": "2026-08-11T05:30:38Z",
+      "prerelease": true
+    }
+  ],
+  "stable": [
+    {
+      "url": "https://github.com/prestige-kim/DoIt/releases/tag/v1.0.4-15",
+      "name": "DoIt 1.0.4",
+      "repo": "DoIt",
+      "tag": "v1.0.4-15",
+      "date": "2026-12-11T11:07:09Z",
+      "prerelease": false
+    }
+  ],
   "calendar": {
-    "total": 596,
+    "total": 598,
     "days": [
       {
         "date": "2025-12-07",
@@ -2242,8 +2776,8 @@
       },
       {
         "date": "2026-12-12",
-        "count": 0,
-        "level": 0
+        "count": 2,
+        "level": 1
       }
     ]
   },
@@ -2321,28 +2855,5 @@
       "date": "2026-12-03T03:19:40Z"
     }
   ],
-  "profileSections": [
-    {
-      "title": "Highlights",
-      "items": [
-        "Google AI Agent Challenge 2026 우수상 수상",
-        "Solved.ac Gold V",
-        "T-LAB (Technology Startup Advanced Lab)",
-        "Big Data MicroDegree · Beginner Level · Handong Global University (2026.08.21)",
-        "Handong Global University · AI Computer Engineering"
-      ]
-    },
-    {
-      "title": "Experience",
-      "items": [
-        "Data Search Intern · Impactive-AI · 2026.06.29 ~ 2026.08.28"
-      ]
-    },
-    {
-      "title": "Activities",
-      "items": [
-        "2026 경북 스타트업 AI 콘텐츠 마케팅 해커톤 · AI 콘텐츠 기획·제작 및 마케팅 프로젝트 과정 수료 · 2026.10.17"
-      ]
-    }
-  ]
+  "profileSections": []
 }

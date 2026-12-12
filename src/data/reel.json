@@ -1,0 +1,38 @@
+[
+  {
+    "repo": "DoIt",
+    "title": "DoIt",
+    "field": "macOS app",
+    "ko": "과제 마감을<br>맥의 노치에서.",
+    "en": "Deadlines live<br>in the notch.",
+    "color": "#e7e4f9",
+    "ink": "#1c1834"
+  },
+  {
+    "repo": "SPOTLINE_statistical_analysis_model",
+    "title": "SPOTLINE",
+    "field": "Machine learning",
+    "ko": "내일 찾아올 손님을<br>미리 예측합니다.",
+    "en": "Forecast tomorrow’s<br>restaurant visits.",
+    "color": "#ffdecd",
+    "ink": "#471a0e"
+  },
+  {
+    "repo": "CV_Term_Project",
+    "title": "Shirt<br>Finder",
+    "field": "Computer vision",
+    "ko": "영상 속 옷을<br>사진에서 찾습니다.",
+    "en": "Match a shirt on<br>camera to a photo.",
+    "color": "#cedbf8",
+    "ink": "#131b40"
+  },
+  {
+    "repo": "claude-mods",
+    "title": "claude-<br>mods",
+    "field": "Developer tools",
+    "ko": "작업 상태가 보이는<br>픽셀 연구실.",
+    "en": "A pixel lab that<br>shows work in motion.",
+    "color": "#261b42",
+    "ink": "#f2e8ff"
+  }
+]

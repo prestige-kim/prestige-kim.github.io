@@ -1,0 +1,17 @@
+svg.portfolio-scene {
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 8 / 5;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  font-family: 'Inter Variable', 'Pretendard Variable', 'Apple SD Gothic Neo', sans-serif;
+  letter-spacing: normal;
+  text-transform: none;
+  font-weight: 400;
+}
+
+.portfolio-scene .scene-reel-mono {
+  font-family: 'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace;
+}

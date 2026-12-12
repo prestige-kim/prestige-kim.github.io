@@ -3,21 +3,41 @@
   "version": "2.0.0",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview",
+    "dev": "next dev",
+    "build": "next build",
     "sync": "node scripts/github.mjs",
     "test": "node --test tests/*.test.mjs",
-    "test:browser": "node scripts/browser.mjs"
-  },
-  "devDependencies": {
-    "playwright": "^1.64.1",
-    "vite": "^8.3.8"
+    "typecheck": "tsc --noEmit",
+    "assets": "node scripts/profile-card.mjs && node scripts/reel.mjs && node scripts/notices.mjs",
+    "prebuild": "npm run assets",
+    "predev": "npm run assets",
+    "postbuild": "node scripts/check-export.mjs",
+    "format": "prettier --write \"app/**/*.{css,tsx}\" \"src/**/*.{css,ts,tsx}\" \"scripts/*.mjs\" \"tests/*.mjs\" next.config.ts package.json tsconfig.json"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource/ibm-plex-mono": "^5.2.0",
+    "@hyperframes/player": "^0.10.38",
     "gsap": "^3.15.1",
-    "pretendard": "^1.3.9"
+    "next": "16.5.1",
+    "pretendard": "^1.3.9",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/three": "^0.187.0",
+    "axe-core": "^4.14.1",
+    "esbuild": "^0.28.2",
+    "prettier": "^3.10.2",
+    "sharp": "^0.35.6",
+    "typescript": "^5.9"
   }
 }

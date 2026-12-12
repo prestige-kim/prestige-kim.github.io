@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /reel/
+
+Sitemap: https://prestige-kim.github.io/sitemap.xml

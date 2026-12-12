@@ -1,0 +1,46 @@
+[
+  {
+    "id": "marketing",
+    "when": "2026.10.17",
+    "category": { "ko": "활동", "en": "Program" },
+    "title": { "ko": "경북 스타트업 AI 콘텐츠 마케팅 해커톤", "en": "Gyeongbuk Startup AI Content Marketing Hackathon" },
+    "summary": { "ko": "AI 콘텐츠 기획·제작과 마케팅 프로젝트 과정을 수료했습니다.", "en": "Completed the program in AI content planning, production and marketing projects." }
+  },
+  {
+    "id": "impactive",
+    "when": "2026.06.29 – 08.28",
+    "category": { "ko": "인턴십", "en": "Internship" },
+    "title": { "ko": "Impactive-AI · Data Search 인턴", "en": "Impactive-AI · Data Search Intern" },
+    "summary": { "ko": "거시경제·원자재·농업·에너지·자동차 분야의 시계열 데이터를 조사했습니다. 발행 기관에서 갱신 주기와 단위, 제공 기간을 확인하고 API, CSV, SDMX 등 반복 수집이 가능한 경로와 대체 출처를 정리했습니다.", "en": "I traced economic, commodity, agriculture, energy and automotive time series to the institutions that publish them. I verified frequency, units and historical coverage and documented repeatable access through APIs, CSV and SDMX, including fallback sources." }
+  },
+  {
+    "id": "big-data",
+    "when": "2026.08.21",
+    "category": { "ko": "교육", "en": "Education" },
+    "title": { "ko": "빅데이터 마이크로디그리", "en": "Big Data MicroDegree" },
+    "summary": { "ko": "한동대학교 빅데이터 마이크로디그리 초급 과정을 이수했습니다.", "en": "Completed the beginner level of the Big Data MicroDegree at Handong Global University." }
+  },
+  {
+    "id": "challenge",
+    "when": "2026",
+    "category": { "ko": "수상", "en": "Award" },
+    "title": { "ko": "Google AI Agent Challenge 우수상", "en": "Google AI Agent Challenge · Excellence Award" },
+    "summary": { "ko": "소상공인을 위한 방문객 분석 서비스 SPOTLINE으로 우수상을 받았습니다. 매장별 방문 기록을 바탕으로 다음 날의 방문객 수를 예측하는 통계 모델을 담당했습니다.", "en": "Our team received an Excellence Award for SPOTLINE, a visitor analytics service for small businesses. I developed its statistical model for predicting the next day’s visitors." },
+    "repo": "SPOTLINE_statistical_analysis_model"
+  },
+  {
+    "id": "lab",
+    "when": "T-LAB",
+    "category": { "ko": "연구", "en": "Research" },
+    "title": { "ko": "Technology Startup Advanced Lab", "en": "Technology Startup Advanced Lab" },
+    "summary": { "ko": "학부 연구생으로 활동하며 논문을 읽고, 그 근거를 다시 찾아볼 수 있게 정리하는 도구를 만들었습니다.", "en": "As an undergraduate researcher, I built tools for reading papers and tracing notes back to their supporting evidence." },
+    "repo": "Paper_Study"
+  },
+  {
+    "id": "handong",
+    "when": "HGU",
+    "category": { "ko": "학력", "en": "Education" },
+    "title": { "ko": "한동대학교 AI 컴퓨터공학", "en": "Handong Global University" },
+    "summary": { "ko": "AI 컴퓨터공학을 공부하며 머신러닝, 컴퓨터 비전과 소프트웨어 개발을 프로젝트로 연결하고 있습니다.", "en": "I study AI Computer Engineering, bringing together machine learning, computer vision and software development through projects." }
+  }
+]
